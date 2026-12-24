@@ -1,1 +1,7 @@
 # This is Amazing engine Co., Ltd. corporate web site repository
+
+== 開発
+
+`docker-compose up` で http://localhost:8000 に開発サーバーが立ち上がります（Node 10 / Gatsby 2）。
+
+文言と画像は `app/src/data/` の JSON で管理しています。どのファイルがどの欄かと、改善の記録、今後の候補は `IMPROVEMENTS.md` を参照してください。

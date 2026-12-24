@@ -1,0 +1,74 @@
+{
+  "nameJa": "Amazing engine株式会社",
+  "nameEn": "Amazing engine Co., Ltd.",
+  "philosophy": [
+    [["良いね。", "を"], ["世の中", "へ。"]],
+    [["『良いね。』", "の"], ["その先", "へ。"]]
+  ],
+  "lead": "ゲーム制作とシステム構築の会社です。\n自社のゲームやサービスを作って運営しながら、受託開発もお受けしています。",
+  "profile": [
+    {
+      "label": "社名",
+      "value": "Amazing engine株式会社",
+      "sub": "Amazing engine Co., Ltd."
+    },
+    {
+      "label": "代表",
+      "value": "代表取締役社長兼CEO 小川 善隆"
+    },
+    {
+      "label": "設立",
+      "value": "2015年5月15日"
+    },
+    {
+      "label": "資本金",
+      "value": "777,777円"
+    },
+    {
+      "label": "事業内容",
+      "value": "自社開発、運営／受託開発"
+    },
+    {
+      "label": "所在地",
+      "value": "〒101-0021 東京都千代田区外神田3丁目15-4 ル・プラトー協和303号室",
+      "link": {
+        "label": "地図を見る",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E5%A4%96%E7%A5%9E%E7%94%B03%E4%B8%81%E7%9B%AE15-4"
+      }
+    },
+    {
+      "label": "法人番号",
+      "value": "7010001167913"
+    }
+  ],
+  "partners": [
+    "合同会社inoree",
+    "OQTA株式会社",
+    "株式会社アーグス",
+    "ワイノック株式会社",
+    "リミックスプロダクションズ",
+    "Javis Co., Ltd."
+  ],
+  "sites": [
+    {
+      "label": "Amazing engine — Games",
+      "url": "https://games.amazingengine.co.jp/"
+    },
+    {
+      "label": "passed.jp",
+      "url": "https://passed.jp/"
+    },
+    {
+      "label": "善龍プロデューサー（YouTube）",
+      "url": "https://www.youtube.com/@%E5%96%84%E9%BE%8D-Good"
+    },
+    {
+      "label": "WebLog",
+      "url": "https://blog.amazingengine.co.jp/"
+    },
+    {
+      "label": "採用情報",
+      "url": "https://en-gage.net/amazingengine/"
+    }
+  ]
+}

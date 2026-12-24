@@ -1,0 +1,80 @@
+{
+  "lead": "作りたい物が、まだ決まっていなくても構いません。いま困っている事から聞かせてください。",
+  "items": [
+    {
+      "topic": "game",
+      "title": "ゲームを作りたい",
+      "body": "企画・デザイン・実装・運営までを、少人数のチームが自分たちの手で動かしています。Steam・Roblox・ブラウザで、いま遊べる物があります。",
+      "proof": [
+        {
+          "label": "Bit Oz",
+          "url": "#work-bitoz"
+        },
+        {
+          "label": "SQUISH!",
+          "url": "#work-squish"
+        },
+        {
+          "label": "ブラウザゲーム集",
+          "url": "#work-games"
+        }
+      ],
+      "proofLabel": "作った物"
+    },
+    {
+      "topic": "web",
+      "title": "Webサービスや\nシステムを作りたい",
+      "body": "無料の英語問題集や、複数のサービスを集約したポータルを、自社で開発して運営しています。",
+      "proof": [
+        {
+          "label": "EnglishPassed",
+          "url": "#work-english"
+        },
+        {
+          "label": "passed.jp",
+          "url": "#work-more"
+        }
+      ],
+      "proofLabel": "作った物"
+    },
+    {
+      "topic": "bot",
+      "title": "チャットで動く\nbotを作りたい",
+      "body": "LINE と Discord で動く bot を作ってきました。LINE の bot は『Salesforce のパートナー賞』を受賞しています。",
+      "proof": [
+        {
+          "label": "ENJOY",
+          "url": "#work-enjoy"
+        },
+        {
+          "label": "あれや",
+          "url": "#work-areya"
+        }
+      ],
+      "proofLabel": "作った物"
+    },
+    {
+      "topic": "video",
+      "title": "店や商品を\nもっと届けたい",
+      "body": "動画や記事を、止まらず出し続ける仕組みごと作ります。動画は、まず1本1,000円（税込）から試せます。",
+      "proof": [
+        {
+          "label": "AI事業",
+          "url": "/ai/"
+        },
+        {
+          "label": "動画のお試し",
+          "url": "/ai/video/"
+        }
+      ],
+      "proofLabel": "詳しく"
+    },
+    {
+      "topic": "xr",
+      "title": "VR/ARや音声で\n作りたい",
+      "body": "VR/AR 映像のプログラミング開発支援と、スマートスピーカーのアプリケーション開発を行っています。",
+      "proof": [],
+      "proofLabel": "作った物"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+[
+  {
+    "id": "bitoz",
+    "title": "Bit Oz",
+    "kind": "Steam で公開中のPCゲーム",
+    "image": "/media/hero/bitoz.webp",
+    "imageLarge": "/media/hero/bitoz-1920.webp",
+    "alt": "Bit Oz のキービジュアル。サイバー都市で、青い狐のキャラクター「オズ」が跳んでいる",
+    "url": "https://bitoz.game.amazingengine.co.jp/",
+    "color": "yellow"
+  },
+  {
+    "id": "squish",
+    "title": "SQUISH!",
+    "kind": "Roblox で無料で遊べるゲーム",
+    "image": "/media/hero/squish.webp",
+    "alt": "SQUISH! のアイコン。怒った顔のピンクのかたまりが、プレス機に潰されかけている",
+    "url": "https://games.amazingengine.co.jp/squish/",
+    "color": "black"
+  },
+  {
+    "id": "games",
+    "title": ["games.", "passed.jp"],
+    "kind": "インストール不要のブラウザゲーム集",
+    "image": "/media/hero/games.webp",
+    "imageLarge": "/media/hero/games-1920.webp",
+    "alt": "ブラウザゲーム4本のプレイ画面。弾ける光の粒、刀で切った果物、膨らむ粒のかたまり、流れ落ちる砂",
+    "url": "https://games.passed.jp/",
+    "color": "orange"
+  },
+  {
+    "id": "videos",
+    "title": ["善龍", "プロデューサー"],
+    "kind": "自社で毎日回している動画チャンネル",
+    "image": "/media/hero/videos.webp",
+    "alt": "自社チャンネルの動画4本。クレーンゲームの前、口を開けたカバ、サンタ帽の巨大タコ、ワニが来たベーグル屋",
+    "url": "https://www.youtube.com/@%E5%96%84%E9%BE%8D-Good",
+    "color": "red"
+  }
+]

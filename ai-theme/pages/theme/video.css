@@ -1,0 +1,40 @@
+/* /ai/video/ だけで足す見た目。style.css の後ろに読まれる */
+.hero::after {
+  background: var(--yellow);
+}
+
+.hero > .sample {
+  display: grid;
+  grid-area: 1 / 2 / span 9;
+  justify-items: center;
+  align-content: center;
+  padding: clamp(28px, 3.4vw, 48px) 24px;
+  background: var(--yellow);
+}
+
+.sample video {
+  display: block;
+  width: clamp(220px, 22vw, 300px);
+  aspect-ratio: 9 / 16;
+  border-radius: 18px;
+  /* 押すまで絵が出ない端末（iPhone など）でも、表紙が見えるようにする */
+  background: var(--black) url("/media/video-poster.webp") center / cover;
+}
+
+.sample figcaption {
+  margin-top: 14px;
+  font-size: 0.9375rem;
+  text-align: center;
+  text-wrap: balance;
+  word-break: auto-phrase;
+}
+
+@media (max-width: 960px) {
+  .hero::after {
+    content: none;
+  }
+
+  .hero > .sample {
+    grid-area: auto;
+  }
+}

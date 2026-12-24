@@ -1,0 +1,174 @@
+{
+  "lead": "自社で作り、世の中へ出してきた物です。",
+  "feature": {
+    "id": "bitoz",
+    "title": ["Bit Oz ", "-Wonder Crusher-"],
+    "kind": "PCゲーム",
+    "year": "2023",
+    "body": "ローグライク要素を含む、デッキ構築型アクションシューティングゲーム。Steam でアーリーアクセス版をリリースしました。",
+    "images": [
+      {
+        "src": "/media/works/bitoz-play-1.webp",
+        "alt": "敵の列に向けて光の弾を撃ち込んでいるゲーム画面"
+      },
+      {
+        "src": "/media/works/bitoz-play-2.webp",
+        "alt": "テレビ型の画面で道具を選ぶショップ画面"
+      },
+      {
+        "src": "/media/works/bitoz-play-3.webp",
+        "alt": "六角形のマスを進むマップ画面"
+      }
+    ],
+    "links": [
+      {
+        "label": "特設サイト",
+        "url": "https://bitoz.game.amazingengine.co.jp/"
+      },
+      {
+        "label": "Steam",
+        "url": "https://store.steampowered.com/app/2233830/Bit_Oz_Wonder_Crusher/"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "squish",
+      "look": "art",
+      "title": "SQUISH!",
+      "kind": "Roblox ゲーム",
+      "year": "2026",
+      "body": "触れたものを、ぷにっと潰す。無料で遊べるカジュアルゲーム。",
+      "images": [
+        {
+          "src": "/media/works/squish.webp",
+          "alt": "怒った顔のピンクのかたまりが、プレス機に潰されかけている SQUISH! のアイコン"
+        }
+      ],
+      "links": [
+        {
+          "label": "公式ページ",
+          "url": "https://games.amazingengine.co.jp/squish/"
+        }
+      ]
+    },
+    {
+      "id": "games",
+      "look": "phones",
+      "title": "games.passed.jp",
+      "kind": "ブラウザゲーム",
+      "body": "KATANA SLICE・SLIME CRUSH など、インストール不要ですぐ遊べるミニゲーム集。",
+      "images": [
+        {
+          "src": "/media/works/game-poppin.webp",
+          "alt": "POPPIN PRESS のプレイ画面。赤と黄の光の粒が弾けている"
+        },
+        {
+          "src": "/media/works/game-katana.webp",
+          "alt": "KATANA SLICE のプレイ画面。刀で果物を切り、FULL CUT! と出ている"
+        },
+        {
+          "src": "/media/works/game-slime.webp",
+          "alt": "SLIME CRUSH のプレイ画面。白い粒のかたまりが膨らんでいる"
+        }
+      ],
+      "links": [
+        {
+          "label": "遊んでみる",
+          "url": "https://games.passed.jp/"
+        }
+      ]
+    },
+    {
+      "id": "areya",
+      "look": "chat",
+      "title": "あれや（Areya）",
+      "kind": "Discord bot",
+      "year": "2025",
+      "body": "会話中の「あれあれ、その、あれ！」を、チャットを離れずその場で形にする AI画像生成 bot。",
+      "talk": [
+        {
+          "who": "me",
+          "text": "/areya neko"
+        },
+        {
+          "who": "bot",
+          "text": "にゃーん"
+        }
+      ],
+      "links": [
+        {
+          "label": "紹介記事",
+          "url": "https://passed.jp/ja/article/areya-discord-bot/"
+        }
+      ]
+    },
+    {
+      "id": "enjoy",
+      "look": "award",
+      "title": ["飲み会の", "神様ばっか ", "in ENJOY"],
+      "kind": "LINE bot",
+      "year": "2017",
+      "body": "『呑み会を盛り上げるbot』をテーマに制作した LINE bot。",
+      "award": {
+        "event": "LINE BOT AWARDS",
+        "prize": "Salesforce の\nパートナー賞"
+      },
+      "links": [
+        {
+          "label": "詳しく見る",
+          "url": "https://amazingengine.co.jp/enjoy/"
+        }
+      ]
+    },
+    {
+      "id": "english",
+      "look": "screen",
+      "title": "EnglishPassed",
+      "kind": "Webサービス",
+      "year": "2018",
+      "body": "中学1〜3年の英文法と語彙を、無料・登録不要で解ける問題集。設問は1,000問超。",
+      "images": [
+        {
+          "src": "/media/works/english.webp",
+          "alt": "EnglishPassed の問題画面。「あなたもバスケットボールファンですか？」の英文の空所を4つの選択肢から選ぶ"
+        }
+      ],
+      "links": [
+        {
+          "label": "解いてみる",
+          "url": "https://english.passed.jp/"
+        }
+      ]
+    }
+  ],
+  "more": [
+    {
+      "title": "passed.jp",
+      "kind": "Webサービス",
+      "year": "2026",
+      "body": "「合格」と「成長」を支援する、無料ウェブサービスのポータル。",
+      "url": "https://passed.jp/"
+    },
+    {
+      "title": "passed games",
+      "kind": "動画メディア",
+      "year": "2018",
+      "body": "人気ゲームの“上達のコツ”を、ゆっくり実況で届けるチャンネル。",
+      "url": "https://youtube.com/channel/UChuzPpSc71j9HLYF0-57cmA"
+    },
+    {
+      "title": ["「Machination」で ", "ゲームアイディア検討"],
+      "kind": "電子書籍",
+      "year": "2018",
+      "body": "BOOTH で、有料版と御試し版を販売しています。",
+      "url": "https://aei.booth.pm/"
+    },
+    {
+      "title": ["守れ！", "コロコロ", "ユニティちゃん！！"],
+      "kind": "スマートフォンゲーム",
+      "year": "2015",
+      "body": "Android 版と iOS 版で配信したゲーム。"
+    }
+  ]
+}

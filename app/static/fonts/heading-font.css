@@ -1,0 +1,302 @@
+/* scripts/heading-font.py が書き出すファイル。手では直さない */
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("/fonts/dela-gothic-one-4e00.woff2?v=b17b45d6") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+4E00-4FFF;
+}
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("/fonts/dela-gothic-one-5000.woff2?v=fe2678fa") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+5000-51FF;
+}
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("/fonts/dela-gothic-one-5200.woff2?v=40cc153d") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+5200-53FF;
+}
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("/fonts/dela-gothic-one-5400.woff2?v=c0c2e954") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+5400-55FF;
+}
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("/fonts/dela-gothic-one-5600.woff2?v=94048651") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+5600-57FF;
+}
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("/fonts/dela-gothic-one-5800.woff2?v=8fbd64ae") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+5800-59FF;
+}
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("/fonts/dela-gothic-one-5a00.woff2?v=68e3960b") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+5A00-5BFF;
+}
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("/fonts/dela-gothic-one-5c00.woff2?v=67ac4a93") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+5C00-5DFF;
+}
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("/fonts/dela-gothic-one-5e00.woff2?v=524890da") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+5E00-5FFF;
+}
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("/fonts/dela-gothic-one-6000.woff2?v=b3a392dc") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+6000-61FF;
+}
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("/fonts/dela-gothic-one-6200.woff2?v=8195d9e4") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+6200-63FF;
+}
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("/fonts/dela-gothic-one-6400.woff2?v=f0384aaf") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+6400-65FF;
+}
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("/fonts/dela-gothic-one-6600.woff2?v=6966c9a4") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+6600-67FF;
+}
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("/fonts/dela-gothic-one-6800.woff2?v=5a015a4d") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+6800-69FF;
+}
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("/fonts/dela-gothic-one-6a00.woff2?v=7786987f") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+6A00-6BFF;
+}
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("/fonts/dela-gothic-one-6c00.woff2?v=9c423e1f") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+6C00-6DFF;
+}
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("/fonts/dela-gothic-one-6e00.woff2?v=908ece1f") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+6E00-6FFF;
+}
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("/fonts/dela-gothic-one-7000.woff2?v=9681684c") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+7000-71FF;
+}
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("/fonts/dela-gothic-one-7200.woff2?v=e42b90af") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+7200-73FF;
+}
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("/fonts/dela-gothic-one-7400.woff2?v=cb13fc6c") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+7400-75FF;
+}
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("/fonts/dela-gothic-one-7600.woff2?v=ed8d95cb") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+7600-77FF;
+}
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("/fonts/dela-gothic-one-7800.woff2?v=1320e956") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+7800-79FF;
+}
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("/fonts/dela-gothic-one-7a00.woff2?v=9a33049d") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+7A00-7BFF;
+}
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("/fonts/dela-gothic-one-7c00.woff2?v=bcb6a2dc") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+7C00-7DFF;
+}
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("/fonts/dela-gothic-one-7e00.woff2?v=6fbfd399") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+7E00-7FFF;
+}
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("/fonts/dela-gothic-one-8000.woff2?v=282c7eb8") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+8000-81FF;
+}
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("/fonts/dela-gothic-one-8200.woff2?v=c7b1d795") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+8200-83FF;
+}
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("/fonts/dela-gothic-one-8400.woff2?v=5e6d243a") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+8400-85FF;
+}
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("/fonts/dela-gothic-one-8600.woff2?v=1b5a881a") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+8600-87FF;
+}
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("/fonts/dela-gothic-one-8800.woff2?v=d447b3ee") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+8800-89FF;
+}
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("/fonts/dela-gothic-one-8a00.woff2?v=84d93c66") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+8A00-8BFF;
+}
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("/fonts/dela-gothic-one-8c00.woff2?v=27073a44") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+8C00-8DFF;
+}
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("/fonts/dela-gothic-one-8e00.woff2?v=95ecb1af") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+8E00-8FFF;
+}
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("/fonts/dela-gothic-one-9000.woff2?v=c28b2720") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+9000-91FF;
+}
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("/fonts/dela-gothic-one-9200.woff2?v=e1c30fd0") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+9200-93FF;
+}
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("/fonts/dela-gothic-one-9400.woff2?v=a84a1113") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+9400-95FF;
+}
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("/fonts/dela-gothic-one-9600.woff2?v=e75d6751") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+9600-97FF;
+}
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("/fonts/dela-gothic-one-9800.woff2?v=357769d3") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+9800-99FF;
+}
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("/fonts/dela-gothic-one-9a00.woff2?v=9d49fb51") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+9A00-9BFF;
+}
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("/fonts/dela-gothic-one-9c00.woff2?v=ba39fe94") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+9C00-9DFF;
+}
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("/fonts/dela-gothic-one-9e00.woff2?v=97973aa9") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+9E00-9FFF;
+}
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("/fonts/dela-gothic-one-others.woff2?v=ef7a46b8") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+D,U+100-107,U+10A-113,U+116-11B,U+11E-123,U+126-12B,U+12E-131,U+136-137,U+139-13E,U+141-148,U+14A-14D,U+150-15B,U+15E-16B,U+16E-17E,U+192,U+1A0-1A1,U+1AF-1B0,U+1CD-1DC,U+218-21B,U+262,U+26A,U+280,U+28F,U+299,U+29C,U+29F,U+2BC,U+2C6-2C7,U+2D8-2DD,U+300-304,U+306-30C,U+312,U+31B,U+323,U+326-328,U+335,U+374-375,U+37E,U+384-38A,U+38C,U+38E-3A1,U+3A3-3CF,U+3D7,U+400-40D,U+40F-45D,U+45F,U+490-491,U+1D00,U+1D04-1D05,U+1D07,U+1D0A-1D0B,U+1D0F,U+1D18,U+1D1B-1D1C,U+1D20-1D22,U+1E80-1E85,U+1E9E,U+1EA0-1EF9,U+2000-200D,U+2042,U+2044,U+2047-2049,U+2051,U+205F,U+2070,U+2074-2079,U+2080-2089,U+20AC,U+2103,U+2109,U+2116-2117,U+2120-2122,U+212B,U+2150-2169,U+2170-2179,U+2189,U+2190-2199,U+21B5,U+21D2,U+21D4,U+2200,U+2202-2203,U+2205,U+2207-2208,U+220B,U+220F,U+2211-2213,U+2215,U+221A,U+221D-221E,U+2220,U+2227-222C,U+2234-2235,U+223D,U+2248,U+2252,U+2260-2261,U+2264-2267,U+226A-226B,U+2282-2283,U+2286-2287,U+22A5,U+2312,U+2318,U+23CE,U+25A1,U+25B2-25B3,U+25BC-25BD,U+25C6-25C7,U+25CA-25CB,U+25CE-25CF,U+25E6,U+25EF,U+2605-2606,U+261C-261F,U+262E,U+2640,U+2642,U+2660-2667,U+2669-266F,U+2766-2767,U+2E2E,U+3231,U+3402,U+34B5,U+34DB,U+378D,U+37E2,U+3B22,U+3BB6,U+3BC3,U+3C0F,U+3E3F,U+3F72,U+4264,U+4453,U+445B,U+459D,U+45EA,U+4844,U+49B0,U+4C17,U+F91D,U+F928-F929,U+F936,U+F970,U+F9D0,U+F9DC,U+FA0E-FA2D,U+FA30-FA48,U+FA4A-FA57,U+FA59-FA5C,U+FA5F-FA65,U+FA67-FA6A,U+FB01-FB02,U+FE11-FE12,U+FE41-FE42,U+FFFD,U+1D11E,U+1D122,U+1D12A-1D12B,U+1F310,U+2000B,U+20B9F,U+20BB7,U+2123D,U+2131B,U+2146E,U+216B4,U+218BD,U+21E34,U+231C4,U+235C4,U+2373F,U+23763,U+23CFE,U+247F1,U+2548E,U+2550E,U+25771,U+259C4,U+25DA1,U+26AFF,U+26E40,U+270F4,U+27684,U+28277,U+283CD,U+29E3D,U+2A190;
+}
+@font-face {
+  font-family: "Dela Gothic One";
+  src: url("/fonts/dela-gothic-one-core.woff2?v=73275583") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+20-7E,U+A0-FF,U+2010,U+2013-2015,U+2018-201A,U+201C-201E,U+2020-2022,U+2025-2026,U+202F-2034,U+2039-203D,U+25A0,U+3000-3003,U+3005-3012,U+3014-3019,U+301C-301D,U+301F,U+3031-3035,U+303B-303D,U+3041-3094,U+3099-309A,U+309D-309E,U+30A0-30FE,U+4E00-4E01,U+4E0A-4E0B,U+4E0D,U+4E16,U+4E26,U+4E2D,U+4E38,U+4E8B,U+4EAC,U+4EBA,U+4ECB,U+4ED5,U+4ED8,U+4EE3,U+4EF6,U+4F01,U+4F1A,U+4F1D,U+4F3A,U+4F55,U+4F5C,U+4F7F,U+4F9D,U+4FE1,U+50CF,U+5148-5149,U+5165,U+516C-516D,U+5177,U+517C,U+5185-5186,U+518D,U+51FA,U+5200,U+5206-5207,U+5217,U+521D,U+5225,U+5236,U+524D,U+52D5,U+533A,U+5343,U+5354,U+53BB,U+53CD,U+53D6-53D7,U+53E3,U+53EF-53F0,U+53F3,U+53F7,U+5408,U+540C-540D,U+5411,U+542B,U+5451,U+548C,U+54C1,U+5546,U+554F,U+5584,U+55B6,U+565B,U+56DE,U+56F0,U+56F3,U+5728,U+5730,U+578B,U+5800,U+5831,U+5834,U+5897,U+58F0,U+58F2,U+5909,U+5916,U+5927,U+59CB,U+59FF,U+5B50,U+5B57,U+5B66,U+5B88,U+5B8C,U+5B9B,U+5B9F,U+5BA2,U+5BA4,U+5BB9,U+5BFE,U+5C0F,U+5C11,U+5C3E,U+5C4A-5C4B,U+5C71,U+5D50,U+5DDD,U+5DE6,U+5DE8,U+5DEE,U+5E02,U+5E0C,U+5E33,U+5E3D,U+5E74,U+5E83,U+5E95,U+5E97,U+5EA6,U+5EF6,U+5F0F,U+5F15,U+5F3E,U+5F53,U+5F59,U+5F62,U+5F79,U+5F85,U+5F8C,U+5F97,U+5FA1,U+5FB9,U+5FC3,U+5FDC,U+6012,U+6027,U+60C5,U+60D1,U+610F,U+6210,U+623B,U+6240,U+624B,U+6253,U+6271,U+6295,U+6298,U+629E,U+62BC,U+62E0,U+6301,U+6311,U+639B,U+63A1-63A2,U+63A5,U+63F4,U+6483,U+64CD,U+652F,U+6559,U+6570,U+6574-6575,U+6587,U+6599,U+65AD,U+65B9,U+65E5,U+6620,U+6642,U+666F,U+66F8,U+66FF-6700,U+6708-6709,U+671B,U+671F,U+672B-672C,U+6731,U+6765,U+6771,U+679A,U+679C,U+67FF,U+682A,U+6838,U+683C,U+6848,U+691C,U+696D,U+6982,U+69CB,U+69D8,U+6A2A,U+6A5F,U+6B04,U+6B21,U+6B62-6B63,U+6B6F,U+6B8B,U+6BCE,U+6BD4,U+6C17,U+6C7A,U+6CC1,U+6CD5,U+6D3E,U+6D41,U+6D5C,U+6ED1,U+6F70,U+7121,U+7248,U+7269,U+7279,U+72D0,U+751F,U+7528,U+7530,U+753B,U+754C,U+756A,U+767A-767B,U+767D,U+76DB,U+76EE,U+76F4,U+76F8,U+7701,U+77AC,U+77E5,U+7802,U+78BA,U+78E8,U+793E,U+795E,U+7981,U+79C1,U+79D2,U+79FB,U+7A0E,U+7A2E,U+7A3F,U+7A4D,U+7A74,U+7A7A,U+7ACB,U+7AEF,U+7B11,U+7B56,U+7BC9,U+7C3F,U+7C4D,U+7C92,U+7CBE,U+7CFB,U+7D04,U+7D0D,U+7D19,U+7D20,U+7D22,U+7D30,U+7D39,U+7D42,U+7D44,U+7D75,U+7D9A,U+7DD2,U+7DE0,U+7E3E,U+7F6E,U+7FD2,U+805E,U+80A2,U+80FD,U+81A8,U+81EA,U+822C,U+826F,U+8272,U+82F1,U+843D,U+8449,U+884C,U+8868,U+88C5,U+8907,U+8981,U+898B,U+89D2,U+89E3,U+89E6,U+8A00,U+8A0E,U+8A17-8A18,U+8A2D,U+8A3C,U+8A66,U+8A71,U+8A73,U+8A9E,U+8AAD,U+8ABF,U+8AC7,U+8CA9,U+8CBC,U+8CC7,U+8CDE,U+8CEA,U+8D64,U+8D70,U+8D85,U+8DB3,U+8DDD,U+8DF3,U+8ECA,U+8EE2,U+8EF8,U+8F09,U+8FBC,U+8FD1,U+8FD4,U+8FF7,U+9001,U+9023,U+9032,U+904A-904B,U+904E,U+9053-9055,U+9078,U+90E8,U+90FD,U+914D,U+91D1,U+91E3,U+9332,U+9577,U+9589,U+958B,U+9593,U+95A2,U+9632,U+9686,U+968E,U+969B,U+96C6,U+96E2,U+96FB,U+9752,U+9762,U+97F3,U+9806,U+982D,U+983C,U+984C,U+9854,U+98F2,U+9A13,U+9AD8,U+9BAA,U+9EC4,U+9ED2,U+9ED9,U+9F8D,U+FF01-FF0A,U+FF0C-FF3D,U+FF3F,U+FF41-FF9F,U+FFE0-FFE2,U+FFE5;
+}

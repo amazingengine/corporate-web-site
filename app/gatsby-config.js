@@ -1,8 +1,9 @@
 module.exports = {
   siteMetadata: {
-    title: `Gatsby Default Starter`,
-    description: `Kick off your next, great Gatsby project with this default starter. This barebones starter ships with the main Gatsby configuration files you might need.`,
-    author: `@gatsbyjs`,
+    title: `Amazing engine株式会社`,
+    tagline: `ゲーム制作・システム構築`,
+    description: `ゲーム制作とシステム構築の会社、Amazing engine株式会社のサイトです。自社のゲームやサービスを作って運営しながら、受託開発もお受けしています。`,
+    siteUrl: `https://amazingengine.co.jp`,
   },
   plugins: [
     `gatsby-plugin-react-helmet`,
@@ -18,17 +19,15 @@ module.exports = {
     {
       resolve: `gatsby-plugin-manifest`,
       options: {
-        name: `gatsby-starter-default`,
-        short_name: `starter`,
+        name: `Amazing engine株式会社`,
+        short_name: `Amazing engine`,
+        lang: `ja`,
         start_url: `/`,
-        background_color: `#663399`,
-        theme_color: `#663399`,
+        background_color: `#ffffff`,
+        theme_color: `#f08218`,
         display: `minimal-ui`,
-        icon: `src/images/gatsby-icon.png`, // This path is relative to the root of the site.
+        icon: `src/images/icon.png`,
       },
     },
-    // this (optional) plugin enables Progressive Web App + Offline functionality
-    // To learn more, visit: https://gatsby.dev/offline
-    // `gatsby-plugin-offline`,
   ],
 }
