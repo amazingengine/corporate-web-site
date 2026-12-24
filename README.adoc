@@ -5,3 +5,7 @@
 `docker-compose up` で http://localhost:8000 に開発サーバーが立ち上がります（Node 10 / Gatsby 2）。
 
 文言と画像は `app/src/data/` の JSON で管理しています。どのファイルがどの欄かと、改善の記録、今後の候補は `IMPROVEMENTS.md` を参照してください。
+
+== 反映
+
+公開中のサイトは GitHub からは出ていないので、`main` に入れただけでは変わりません。公開用のフォルダが有る所で `release.py` を動かします。使い方は `IMPROVEMENTS.md` の「反映のしかた」に有ります。

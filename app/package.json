@@ -27,6 +27,7 @@
   "license": "MIT",
   "scripts": {
     "build": "gatsby build",
+    "dist": "gatsby clean && gatsby build && rm -rf ../dist && cp -R public ../dist && find ../dist -name '*.map' -delete && rm ../dist/webpack.stats.json",
     "develop": "gatsby develop",
     "format": "prettier --write src/**/*.{js,jsx}",
     "start": "npm run develop",

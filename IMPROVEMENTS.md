@@ -43,26 +43,39 @@ Amazing engine株式会社のWeb上の玄関として、毎日少しずつ改善
 | 直す物 | 担当 | 場所 |
 | --- | --- | --- |
 | 記事、文言、値段、ロゴ、フッターの言葉 | 運用（Muse、毎日）。データだけ | `ai_site_plan` の `words/site/content/`、`words/site/data/`、`pages/data/` |
-| 見た目 | デザイン（Claude Code）。theme だけ | このリポジトリの `ai-theme/` で直し、`ai_site_plan` の同じ場所に重ねる |
+| 見た目 | デザイン（Claude Code）。theme だけ | このリポジトリの `ai-theme/` で直し、`release.py` で反映する |
 
 - 書き出された `ai/index.html`、`ai/video/index.html`、`ai/words/**` は手で直さない（次の公開で上書きされる）
 - `ai-theme/` を直したら、`cd app && npm run build && python3 scripts/ai-preview.py` で、公開中の文章に当てて見る
 - 見出しの書体は `/fonts/`、絵は `/media/` を使う（どちらも `app/static/` に有る）。公開用のフォルダにまだ無くても、端末の書体と色の面で表示される
-- `consult.html` は「相談する」の入口。`ai_site_plan` の2つの `layout.html` の、`<footer` の直前に入れる。`layout.html` の実物は、まだ見ていない
+- `consult.html` は「相談する」の入口。`release.py` が、`ai_site_plan` の2つの `layout.html` の `<footer` の直前に入れる
 - `/ai/` と `/ai/video/` は、3番目の章が黄色い面になり、箇条書きが大きくなる。今は「証拠は、自社の実物です」と「値段（税込）」
 - 記事は、最初の段落が朱の面に大きく載る。段落の数、題名の長さ、画像やカードで始まる記事などで崩れない事は確かめてある
 
-## デプロイ時の注意
+## 反映のしかた
 
-- `app/public/` の中身を、公開用のフォルダ（corporate tree）に重ねて置く。フォルダごと入れ替えたり、中の物を消したりしない
-- 次の物はこのリポジトリには無い。上書き・削除しないこと
-  - `/ai/` 以下と `/sitemap.xml`（`ai_site_plan` の `publish.py` が書き出す）
+公開中のサイトは、GitHub から出ているのではない。`ai_site_plan` の `publish.py` が、公開用のフォルダ（corporate tree）から出している。
+だから `main` に入れただけでは変わらない。`publish.py` が動く所で、次の2行を動かす（2回目からは、1行目の代わりに `git -C ae-design pull`）。
+
+```
+git clone --depth 1 https://github.com/amazingengine/corporate-web-site ae-design
+python3 ae-design/release.py <ai_site_plan のフォルダ> <公開用のフォルダ>
+```
+
+- 置く → `publish.py --no-deploy` で作る → 確かめる → `publish.py` で公開する → 本番を確かめる、まで進む。作った物がおかしければ、元に戻して止まる
+- `--no-deploy` を付けると、公開の手前で止まる。`--undo` で、1つ前の状態に戻す
+- 替えるのは、theme の CSS、`layout.html` の「相談する」、トップページのファイルだけ。記事、文言、値段には触らず、今有るファイルは消さない
+- `dist/` は、公開する形に作った物。`app/` を直したら、`cd app && npm run dist`（Node 10）で作り直して、一緒に commit する。忘れると、反映しても変わらない
+- このリポジトリだけを Cloudflare から直接公開しない。次の物はここに無いので、消えてしまう
+  - `/ai/` 以下と `/sitemap.xml`（`publish.py` が書き出す）
   - `/enjoy/`、`/girl-ball-roll-hit-protect/`、`/amazingengine-co-ltd/`、`/robots.txt`、`/wp-content/`、`/wp-includes/`（残っている古いページが使っている）
-- 本番用に作る前に `gatsby clean` をする（前に作ったファイルが `public/` に残るため）
 - Google Analytics（GA4）は、`amazingengine.co.jp` で開いた時だけ動く
-- 今の公開サイトは、無い URL を開いてもトップページを 200 で返す（2026-12-24 に確認）。`404.html` を置いた後に、404 が返るかを確かめる
+- 反映する前のサイトは、無い URL を開いてもトップページを 200 で返す（2026-12-24 に確認）。`404.html` が置かれると 404 が返るはずで、`release.py` が最後に確かめる
 
 ## ログ
+
+### 2026-12-25
+- 反映の仕組み（`release.py` と `dist/`）を足した。公開中のページから作った模型のフォルダで、成功する時、失敗する時、戻す時を試してある。本物のフォルダでは、まだ動かしていない
 
 ### 2026-12-24
 - `/ai/` 以下を「運用はデータだけ、デザインは theme だけ」に分ける決まりに合わせた
